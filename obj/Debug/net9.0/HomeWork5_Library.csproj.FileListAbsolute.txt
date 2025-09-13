@@ -1,0 +1,5 @@
+/Users/burhanorucov/Documents/STEP/EntityFramework/HomeWork5_Library/HomeWork5_Library/obj/Debug/net9.0/HomeWork5_Library.csproj.AssemblyReference.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/HomeWork5_Library/HomeWork5_Library/obj/Debug/net9.0/HomeWork5_Library.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burhanorucov/Documents/STEP/EntityFramework/HomeWork5_Library/HomeWork5_Library/obj/Debug/net9.0/HomeWork5_Library.AssemblyInfoInputs.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/HomeWork5_Library/HomeWork5_Library/obj/Debug/net9.0/HomeWork5_Library.AssemblyInfo.cs
+/Users/burhanorucov/Documents/STEP/EntityFramework/HomeWork5_Library/HomeWork5_Library/obj/Debug/net9.0/HomeWork5_Library.csproj.CoreCompileInputs.cache
